@@ -1,7 +1,7 @@
 
 # 👋 Aung Min Khant (Tyler)
 
-> Computing Graduate | Software Engineering & Web Development | IT Support & Networking | CompTIA A+ in Progress | Future Cloud/DevOps | London, UK
+> Computing Graduate | Software Engineering & Web Development | IT Support & Networking | Google IT Support Professional Certificate (Coursera), in progress | Future Cloud/DevOps | London, UK
 
 Welcome to my GitHub portfolio repository.
 
@@ -15,7 +15,7 @@ Visit my portfolio here:
 
 👉 **https://aminkhant1999.github.io/**
 
-The portfolio presents my software engineering and web development projects, IT support and networking knowledge, CompTIA A+ study, customer-service background and future cloud/DevOps interests.
+The portfolio presents my software engineering and web development projects, IT support and networking knowledge, ongoing Google IT Support Professional Certificate coursework on Coursera, customer-service background and future cloud/DevOps interests.
 
 ---
 
@@ -186,7 +186,7 @@ New projects will continue to be added as I develop my software engineering skil
 
 # 🎯 Current Direction
 
-I'm open to graduate and entry-level opportunities in software engineering, web development, IT support and technical support. I'm currently studying CompTIA A+ and strengthening my networking knowledge, with a longer-term interest in cloud infrastructure and DevOps.
+I'm open to graduate and entry-level opportunities in software engineering, web development, IT support and technical support. I'm currently pursuing the Google IT Support Professional Certificate (Coursera) and strengthening my networking knowledge, with a longer-term interest in cloud infrastructure and DevOps.
 
 ---
 
